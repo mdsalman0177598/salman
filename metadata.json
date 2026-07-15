@@ -1,0 +1,6 @@
+{
+  "name": "APK Guide",
+  "description": "An application explaining how to download APKs and analyzing Android project ZIP files.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
